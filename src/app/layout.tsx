@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     description: "AI-powered development with modern React stack",
   },
   other: {
-    "facebook-domain-verification": "sve7z7zo6zd3xsakdgrny57ihk06ix",
+    "facebook-domain-verification": ["sve7z7zo6zd3xsakdgrny57ihk06ix", "h08z823ztgjh23eaj8ruw333cg3l6h"],
   },
 };
 
